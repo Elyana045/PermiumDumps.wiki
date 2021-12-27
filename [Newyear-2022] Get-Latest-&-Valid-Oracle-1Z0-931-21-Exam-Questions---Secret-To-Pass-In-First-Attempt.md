@@ -24,7 +24,7 @@
 	<div style="background: #ee9d1e; border: 1px solid rgb(204, 204, 204); padding: 5px 10px; text-align: justify;"><span style="font-size:11pt"><span style="line-height:normal"><span style="tab-stops:list 36.0pt"><span style="font-family:Calibri,sans-serif"><b><span style="font-size:12.0pt"><span new="" roman="" style="font-family:" times=""><span style="color:#c0392b;">Exam Language:</span> <span style="color:#000000;">English</span></span></span></b></span></span></span></span></div>
 	</li>
 	<li style="margin:0cm 10pt">
-	<div style="background: #ee9d1e; border: 1px solid rgb(204, 204, 204); padding: 5px 10px;"><span style="font-size:11pt"><span style="line-height:normal"><span style="tab-stops:list 36.0pt"><span style="font-family:Calibri,sans-serif"><b><span style="font-size:12.0pt"><span new="" roman="" style="font-family:" times=""><span style="color:#000000;">Promo Code For 1Z0-931-21 Dumps:</span><span style="color:#f1c40f;"> </span><span style="color:#ffffff;"><span style="background-color:#3d79c7;">save25</span></span></span></span></b></span></span></span></span></div>
+	<div style="background: #ee9d1e; border: 1px solid rgb(204, 204, 204); padding: 5px 10px;"><span style="font-size:11pt"><span style="line-height:normal"><span style="tab-stops:list 36.0pt"><span style="font-family:Calibri,sans-serif"><b><span style="font-size:12.0pt"><span new="" roman="" style="font-family:" times=""><span style="color:#000000;">Promo Code For 1Z0-931-21 Dumps:</span><span style="color:#f1c40f;"> </span><span style="color:#ffffff;"><span style="background-color:#3d79c7;">NY25</span></span></span></span></b></span></span></span></span></div>
 	</li>
 </ul>
 
